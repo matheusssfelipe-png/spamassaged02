@@ -1,0 +1,9 @@
+# Internal working files, not part of the published site
+PROMPT-PRESELL.md
+deploy-hostinger.zip
+*.tmp.zip
+
+# Original uploads; the page uses the resized copies
+images/desktop.jpg
+images/mobile.jpg
+images/Design sem nome*/
