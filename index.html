@@ -1159,6 +1159,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     });
   }
 
+  /* The dialer opens over the page instead of replacing it, so the hit
+     leaves on its own. Holding the tap and reopening tel: afterwards is
+     riskier: browsers can refuse to open the phone app without a fresh tap. */
+  function trackCall() {
+    gtag('event', 'conversion', {
+      'send_to': 'AW-18313997343/v22OCJ-U-cMdEJ_Y5ZxE',
+      'value': 1.0,
+      'currency': 'EUR'
+    });
+  }
+
   // Selected by destination, so any button added later counts on its own
   function bindClicks(selector, handler) {
     document.querySelectorAll(selector).forEach(function(link) {
@@ -1172,6 +1183,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   bindClicks('a[href*="simplybook.it"]', trackConversion);
   bindClicks('a[href*="wa.me"]', trackWhatsApp);
+  bindClicks('a[href^="tel:"]', trackCall);
 </script>
 
 </body>
